@@ -66,10 +66,10 @@ Temporal and spatial information can be defined with [owl time](https://www.w3.o
 
 We can now link the new required resource as participant of our incident (isParticipantOf is inverse relation of hasParticipant). The inverse relations are automatically added by reasoner into RDF database so now there is also property con:hasParticipant in the Incident data. 
 
-:NewActorName a con:Actor;
-   edxl:category edxl:Required, edxl:Personnel;
-   con:isParticipantOf <Incident-2016-1000>;
-   edxl:specialInstructions “Describe the special instrcutions for the resources”.
+    :NewActorName a con:Actor;
+      edxl:category edxl:Required, edxl:Personnel;
+      con:isParticipantOf <Incident-2016-1000>;
+      edxl:specialInstructions “Describe the special instrcutions for the resources”.
 
 Note tahat the COncORDE Incident model makes an distinction of Actors and non-human resources while EDXL standard treats both as resources.
 
@@ -78,12 +78,12 @@ We have now in our COncORDE model the knowledge that we need some special resour
 
 As part of producing a report about incident such as edxl:SitRep report we make a search of our data store about various types of resources needed and count them into ResponseResourcesTotal. EDXL vocabulary provides means to define various reports. Reports can provide counts of resources that are members of listed categories. 
 
-:Sitrep1 con:Report;
-   edxl:category edxl:SitRep;
-   edxl:hasCount [ a edxl:Count;
-      edxl:category edxl:Required, edxl:Personnel;
-      edxl:value 1
-   ].
+    :Sitrep1 con:Report;
+       edxl:category edxl:SitRep;
+       edxl:hasCount [ a edxl:Count;
+          edxl:category edxl:Required, edxl:Personnel;
+          edxl:value 1
+    ].
 
 There are several types of report categories defined in EDXL vocabulary, for example edxl:HAVE that provide count of resources for individual hospital etc. Concorde ontology also defines a new report type con:WeatherForecast.
 
