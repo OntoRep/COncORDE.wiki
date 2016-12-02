@@ -36,6 +36,7 @@ This shows the nature of a RDF model. It consists of separate nodes linked toget
     </rdf:RDF>
 
 Or JSON-LD. The example after some tidying up as JSON-LD:
+
     { "@context": {
           "con":"http://w3id.org/concorde/ontology/concorde#",
           "edxl":"http://w3id.org/concorde/ontology/EDXL#"},
