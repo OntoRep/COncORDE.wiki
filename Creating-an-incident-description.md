@@ -85,7 +85,7 @@ As part of producing a report about incident such as edxl:SitRep report we make 
           edxl:value 1
     ].
 
-There are several types of report categories defined in EDXL vocabulary, for example edxl:HAVE that provide count of resources for individual hospital etc. Concorde ontology also defines a new report type con:WeatherForecast.
+There are several types of report categories defined in EDXL vocabulary, for example edxl:HAVE that provide count of resources for individual hospital etc. Concorde ontology also defines a new report type con:WeatherReport.
 
 ##Agents vs Roles
 
