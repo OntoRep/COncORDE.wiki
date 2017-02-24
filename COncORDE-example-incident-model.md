@@ -1,4 +1,6 @@
-Below is represented an example COncORDE incident model that is built on top of the COncORDE incident ontology and the EDXL vocabulary:
+Below is represented an example COncORDE incident model that is built on top of the COncORDE incident ontology and the EDXL vocabulary. 
+
+The example describes a structure fire incident in a rural area. The incident is categorized as severe and it can cause evacuations and mass notifications, for example. Moreover, the incident model identifies multiple patients and their triage categories, as well as, involved emergency response resources. Finally, the incident model contains references to external content that provide additional information about the incident (e.g. pictures from the incident scene, weather forecast). 
 
 ```
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> . #Resource data framework
@@ -13,7 +15,7 @@ Below is represented an example COncORDE incident model that is built on top of 
 @prefix con: <http://www.purl.org/Concorde#> .     #Concorde namespace tbd
 #An example incident description
 <Incident-2016-1000> a con:Incident;
-  rdfs:label "Incident-2016-2012"; #Generate label from day & number as an example
+  rdfs:label "Incident-2016-2012"; #Generated label from day & number as an example
   geo:location [ geo:lat 40.741895 ; geo:long -73.989308 ] ;#No need to define incident as a geo entity to use properties
   time:hasBeginning [time:inDateTime "2016-20-12T12:02:00Z"^^xsd:dateTime]; #incident is a owl-time temporal entity
   rdfs:comment "A structure fire in rural area. Multiple victims,some with burn injuries."@en;
