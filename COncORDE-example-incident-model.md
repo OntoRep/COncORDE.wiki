@@ -1,6 +1,6 @@
 Below is represented an example COncORDE incident model that is built on top of the COncORDE incident ontology and the EDXL vocabulary. 
 
-The example describes a structure fire incident in a rural area. The incident is categorized as severe and it can cause evacuations and mass notifications, for example. Moreover, the incident model identifies multiple patients and their triage categories, as well as, involved emergency response resources. Finally, the incident model contains references to external content that provide additional information about the incident (e.g. pictures from the incident scene, weather forecast). 
+The example describes a structure fire incident that occurs in a rural area. The incident is categorized as severe and it can cause evacuations and mass notifications, for example. Moreover, the incident model identifies multiple patients and their triage categories, as well as, involved emergency response resources. Finally, the incident model contains references to external content that provide additional information about the incident (e.g. pictures from the incident scene, weather forecast). 
 
 ```
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> . #Resource data framework
